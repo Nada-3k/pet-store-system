@@ -1,0 +1,19 @@
+# Build output
+out/
+build/
+dist/
+*.class
+*.jar
+
+# IDE files
+nbproject/private/
+.idea/
+*.iml
+.vscode/
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Saved orders
+Order.txt
